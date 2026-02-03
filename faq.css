@@ -1,0 +1,139 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: arial, sans-serif;
+    box-sizing: border-box;
+}
+
+.content { 
+  display: block; 
+}
+
+@media (min-width: 768px) {
+  .content { 
+    display: flex; 
+  }
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 100px;
+    background: white;
+}
+
+.logo{
+    font-size: 34px;
+    font-weight: bold;
+    color: #3b87b6;
+}
+
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap: 45px;
+}
+
+.nav-links a{
+    font-size: 18px;
+    text-decoration: none;
+    color: #000;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover{
+    color: #3b87b6
+}
+
+.faq-container{
+    padding: 40px 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.faq-card{
+    border-radius: 14px;
+    width: 100%;
+    padding: 24px 32px;
+    color: white;
+    cursor: pointer;
+}
+
+.dark{
+    background-color: #3b87b6;
+}
+
+.light{
+    background-color: #87e3e8;
+}
+
+.faq-card summary{
+    font-size: 26px;
+    font-weight: bold;
+   
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.faq-card p{
+    margin-top: 14px;
+    font-size: 16px;
+}
+
+.footer-wrapper{
+    margin-top: 60px;
+    margin-bottom: 60px;
+    display: flex;
+    justify-content: center;
+}
+
+.neurospark-footer {
+  background: #f2f2f2;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+  width: 90%;
+
+  border-radius: 18px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+  transition: transform 0.25s
+}
+
+.neurospark-footer:hover{
+    transform: scale(1.04);
+}
+
+.neurospark-footer h2 {
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+  color: #4B7BE5;
+}
+
+.footer-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.footer-btn {
+  padding: 10px 18px;
+  background: #4B7BE5;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.footer-btn:hover {
+  background: #6B95F0;
+}
+
+.footer-text {
+  font-size: 13px;
+  opacity: 0.7;
+}

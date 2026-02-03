@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="contact.css">
+        <title>NeuroSpark | Navigate, Connect, Thrive</title>
+    </head>
+
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script>
+        (function(){
+    emailjs.init("4B83mTg0nTBkhCTh3"); 
+  })();
+
+  function sendQuery(){
+    var query = document.getElementById("userQuery").value;
+
+    emailjs.send("service_xibgzok","template_q048iui",{
+        query_message: query
+    })
+  
+  .then(function () {
+    alert("Your query has been sent! We'll get back to you soon!");
+    document.getElementById("userQuery").value = "";
+})}
+    </script>
+
+    <body>
+        <nav class="navbar">
+            <div class="logo">NeuroSpark</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="communication.html">Communication Board</a></li>
+                <li><a href="worksheets.html">Worksheets</a></li>
+                <li><a href="faq.html">FAQs</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="page-container">
+            <div class="card dark">
+                <h2>Ask An Expert</h2>
+                <div class="option">Moulding Minds (Behavioural) - 091729 15745</div>
+                <div class="option">Walnut Clinic (Speech & Occupational) - 086685 46502</div>
+                <div class="option">The Curious Mind (Occupational) - 089838 30439</div>
+                <div class="option">Helping Hearts (Behavioural) - 089567 26107</div>
+            </div>
+
+            <div class="card dark">
+                <h2>Drop In A Query:</h2>
+                <input id="userQuery" type="text" placeholder="Type your query here...">
+                <button class="submit-btn" onclick="sendQuery()">Submit</button>
+            </div>
+        </div>
+
+        <div class="footer-wrapper">
+        <footer class="neurospark-footer">
+  <h2>NeuroSpark</h2>
+
+  <div class="footer-buttons">
+    <a href="mailto:ashneer650@gmail.com" class="footer-btn">Email Us</a>
+    <a href="community.html" class="footer-btn">Meet our Community</a>
+    <a href="contact.html" class="footer-btn">Contact Us</a>
+  </div>
+  </footer>
+  </div>
+    </body>
+</html>
